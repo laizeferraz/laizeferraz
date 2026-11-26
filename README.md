@@ -5,9 +5,9 @@ Frontend Software Engineer | Sunshine Coast, QLD, Australia
 ## 🚀 About Me
 I'm an enthusiastic and self-motivated Frontend Developer with a strong background in building scalable and maintainable web applications. My experience spans roles at Grok Academy, Palo IT, and Academy Xi, contributing to both client projects and educational initiatives. I thrive in cross-functional teams and am passionate about delivering high-quality, accessible, and inclusive user experiences.
 
-**Main Tech:** React, TypeScript, Next.js, JavaScript, Tailwind CSS, Styled Components, Web Components
+**Main Tech:** React, TypeScript, Next.js, JavaScript, Tailwind CSS, Styled Components, Web Components, Storybook
 
-**Practices:** Agile methodologies, Unit testing (Jest, Vitest), CI/CD, Accessibility, Atomic Design
+**Practices:** Component libraries, Design tokens, Agile methodologies, Unit testing (Jest, Vitest), CI/CD, Accessibility, Atomic design, Documentation
 
 **Strengths:** Clear communication, proactive problem-solving, code quality, and mentorship
 
@@ -16,14 +16,14 @@ I'm an enthusiastic and self-motivated Frontend Developer with a strong backgrou
 
 **Backend:** Node.js
 
-**Testing & DevOps:** Jest, Vitest, Storybook, Open Web Components Testing, Automation scripts
+**Testing & DevOps:** Jest, Vitest, Storybook, Open Web Components Testing, Automation scripts, Docker, AWS, Cloudflare
 
 **Mentoring:** Experienced in mentoring and instructing aspiring web developers in HTML, CSS, JavaScript, React, and Git, providing individualized coaching and fostering industry-ready skills through hands-on learning
 
-**Other:** Git, Agile, Jira, Figma, Storybook, Accessibility
+**Other:** Git, Scrum, Jira, Figma
 
 ## 👩‍💻 Notable Projects
-**Portfolio2023:** Personal portfolio with latest projects (Next.js, TailwindCSS)
+**Portfolio2026:** Personal portfolio with latest projects (Next.js, TailwindCSS)
 
 **Let Me Ask 2.0:** Q&A web app supporting real-time collaborative rooms (Next.js, TypeScript, TailwindCSS, Firebase)
 
@@ -37,7 +37,7 @@ I'm an enthusiastic and self-motivated Frontend Developer with a strong backgrou
 
 
 ## 🌱 Current Focus
-Advanced React patterns and scalable frontend architecture
+Learning Full-stack development - Pos graduation program - Rocketseat
 
 Inclusive design and automated accessibility testing
 
